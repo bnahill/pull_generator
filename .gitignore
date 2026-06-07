@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Output directory for generated STL files
+pulls_stl/
+
+# OS-specific files
+.DS_Store
+Thumbs.db

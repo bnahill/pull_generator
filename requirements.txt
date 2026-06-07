@@ -1,0 +1,16 @@
+ImageIO==2.37.3
+lazy-loader==0.5
+mapbox_earcut==2.0.0
+networkx==3.6.1
+numpy==2.4.4
+numpy-stl==3.2.0
+opencv-python==4.13.0.92
+packaging==26.2
+pillow==12.2.0
+python-utils==3.9.1
+scikit-image==0.26.0
+scipy==1.17.1
+shapely==2.1.2
+tifffile==2026.5.2
+trimesh==4.12.2
+typing_extensions==4.15.0
